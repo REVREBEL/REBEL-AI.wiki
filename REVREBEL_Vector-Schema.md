@@ -40,7 +40,7 @@ This document defines the schema specifications for all REVREBEL vector database
 <br> 
 <br> 
 
-## prod_asset_embeddings Schema 
+## prod\_asset_embeddings Schema 
 
 **Purpose:** Visual and audio asset semantic search with multimodal embeddings
 
@@ -49,7 +49,7 @@ This document defines the schema specifications for all REVREBEL vector database
 | Field Name       | Field Type              | Nullable | Default Value | Description                                               | Index |
 | ---------------- | ----------------------- | :------: | ------------- | --------------------------------------------------------- | :---: |
 | primary_key (PK) | VARCHAR (128)           |    No    | —             | The Primary Key                                           |       |
-| vector           | FLOAT_VECTOR (512)      |    No    | —             | Visual/audio embedding (CLIP/CLAP models)                 |   ✅   |
+| vector           | FLOAT_VECTOR (1536)      |    No    | —             | Visual/audio embedding (CLIP/CLAP models)                 |   ✅   |
 | domain           | VARCHAR (32)            |    No    | —             | Primary content category (e.g., coding, design, strategy) |   ✅   |
 | asset_type       | VARCHAR (32)            |    Yes   | —             | Type of asset (logo, photo, graphic, video, audio)        |   ✅   |
 | format           | VARCHAR (4)             |    Yes   | —             | File format (png, svg, jpg, ttf, mp4, wav, pdf)           |   ✅   |

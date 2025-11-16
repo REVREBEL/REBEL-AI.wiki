@@ -1,4 +1,4 @@
-# ✅ Zilliz Migration Documentation - COMPLETE
+# ✅ Zilliz Documentation 
 
 ## All Documentation Updated Successfully! 🎉
 

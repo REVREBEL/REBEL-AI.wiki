@@ -1,4 +1,4 @@
-# Zilliz Migration Updates Guide
+# Zilliz Guide
 ## Changes Required for PersonaIndexReference.md
 
 ### 1. HEADER UPDATE (Top of Document)
